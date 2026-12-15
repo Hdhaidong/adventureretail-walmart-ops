@@ -1,0 +1,7 @@
+id,label,url,use,status,note
+walmart-home,Walmart 首页,https://www.walmart.com/,公共页,candidate,需人工核实（2026-12-15 生成）
+walmart-seller,Walmart Marketplace 卖家,https://marketplace.walmart.com/,入驻/政策,candidate,需人工核实（2026-12-15 生成）
+walmart-search,Walmart 搜索（模板）,https://www.walmart.com/search?q={keyword},关键词/竞品/价格,candidate,需人工核实（2026-12-15 生成）
+walmart-help,Walmart 卖家帮助,https://sellerhelp.walmart.com/,规则/帮助,candidate,需人工核实（2026-12-15 生成）
+walmart-ads,Walmart Connect,https://walmartconnect.com/,广告,candidate,需人工核实（2026-12-15 生成）
+walmart-help-page,Walmart 帮助中心,https://www.walmart.com/help,退货/客服,candidate,需人工核实（2026-12-15 生成）
